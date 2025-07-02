@@ -1,8 +1,41 @@
-# Default ignored files
-/shelf/
-/workspace.xml
+# ----------------------------------------
+# JetBrains / IntelliJ IDEA
+# ----------------------------------------
+.idea/
+*.iml
+out/
+
 # Editor-based HTTP Client requests
 /httpRequests/
-# Datasource local storage ignored files
+
+# Datasource local storage
 /dataSources/
 /dataSources.local.xml
+
+# IDE shelves & workspace
+/shelf/
+/workspace.xml
+
+# ----------------------------------------
+# Gitpod (runtime cache)
+/.gitpod/
+/gp/
+
+# macOS
+.DS_Store
+
+# Node / React Native
+node_modules/
+dist/
+build/
+lib/
+.expo/
+.expo-shared/
+web-build/
+ios/build/
+android/.gradle/
+android/app/build/
+
+# Env & secrets
+.env*
+*.log
