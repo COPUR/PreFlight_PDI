@@ -18,7 +18,7 @@ Below are the full contents for each file; copy‑paste into separate Markdown f
 
 ---
 
-## 00\_overview\.md
+## 00_overview.md
 
 ```markdown
 # 0️⃣ End‑to‑End Implementation Walkthrough
@@ -37,7 +37,7 @@ Below are the full contents for each file; copy‑paste into separate Markdown f
 
 ---
 
-## 01\_context.md
+## 01_context.md
 
 ````markdown
 # 1️⃣ Context Diagram (C4 L1)
@@ -64,8 +64,6 @@ graph TD
   Backend -->|Mail Send| SendGrid
   MobileApp -.-> Monitoring
   Backend --> Monitoring
-````
-
 ````
 
 ---
@@ -100,8 +98,6 @@ graph LR
   Express --> TeslaAPI
   Express --> Drive
   Express --> SendGrid
-````
-
 ````
 
 ---
@@ -143,8 +139,6 @@ graph TD
   ReportAgg --> MailPort
 ````
 
-````
-
 ---
 
 ## 04_domain_map.md
@@ -163,8 +157,6 @@ graph LR
   InspectionBC --"FaultSummary"--> ReportingBC
   InspectionBC --"UploadToken"--> MediaBC
   MediaBC --"MediaLink"--> InspectionBC
-````
-
 ````
 
 ---
@@ -211,8 +203,6 @@ sequenceDiagram
   App -->> User: Success screen
 ````
 
-````
-
 ---
 
 ## 06_security_dfd.md
@@ -230,8 +220,6 @@ flowchart TB
 
   classDef boundary fill:#f0f8ff,stroke:#000;
   class Mobile,Backend boundary;
-````
-
 ````
 
 ---
@@ -259,12 +247,9 @@ graph TD
   WebPod --> Drive & TeslaAPI & SendGrid
 ````
 
-```
-
 ---
 
 ### How to use this index
 
 Either keep this single file (*GitHub renders anchors nicely*) **or** split each fenced block into its own Markdown file inside `/docs`. The filenames in the index reflect the recommended structure.
 
-```
