@@ -39,9 +39,9 @@ repo
 
 | Diagram                 | File                                                 |
 | ----------------------- | ---------------------------------------------------- |
-| **Component diagram**   | [`component_diagram.md`](./component_diagram.md)     |
-| **Integration diagram** | [`integration_diagram.md`](./integration_diagram.md) |
-| **Sequence diagram**    | [`sequence_diagram.md`](./sequence_diagram.md)       |
+| **Component diagram**   | [`docs/02_container.md`](./docs/02_container.md)     |
+| **Integration diagram** | [`docs/01_context.md`](./docs/01_context.md)         |
+| **Sequence diagram**    | [`docs/05_sequence_e2e.md`](./docs/05_sequence_e2e.md) |
 
 GitHub natively renders Mermaid—open any of the files above to view the diagrams.
 
